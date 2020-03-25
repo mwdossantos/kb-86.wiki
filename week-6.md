@@ -33,13 +33,12 @@ Thinking about several themes a few sprung to mind:
 
 ### Audi
 ![image](images/audi.jpg)
-[[images/audi.jpg]]
 
 ### Star Wars
-[[images/starwars.jpg]]
+![image](images/starwars.jpg)
 
 ### COVID-19
-[[images/covid.jpg]]
+![image](images/covid.jpg)
 
 ### Planning
 Thinking out the next few weeks - planning
