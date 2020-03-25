@@ -1,5 +1,3 @@
-# Week 6: Research & Planning
-
 I hereby welcome you to the next part of this minor.
 
 ## Activities
