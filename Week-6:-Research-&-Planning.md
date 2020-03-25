@@ -32,13 +32,14 @@ Looking back at the first part of this minor, everyone agreed that without clear
 Thinking about several themes a few sprung to mind:
 
 ### Audi
+![image](images/audi.jpg)
 [[images/audi.jpg]]
 
 ### Star Wars
-![img](/images/starwars.jpg)
+[[images/starwars.jpg]]
 
 ### COVID-19
-![img](/images/covid.jpg)
+[[images/covid.jpg]]
 
 ### Planning
 Thinking out the next few weeks - planning
