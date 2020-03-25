@@ -36,7 +36,6 @@ Thinking about several themes a few sprung to mind:
 
 ### Star Wars
 ![img](/images/starwars.jpg)
-[[/images/starwars.jpg]]
 
 ### COVID-19
 ![img](/images/covid.jpg)
