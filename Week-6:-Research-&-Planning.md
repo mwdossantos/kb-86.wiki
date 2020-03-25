@@ -32,7 +32,7 @@ Looking back at the first part of this minor, everyone agreed that without clear
 Thinking about several themes a few sprung to mind:
 
 ### Audi
-![img](/images/audi.jpg)
+[[images/audi.jpg]]
 
 ### Star Wars
 ![img](/images/starwars.jpg)
