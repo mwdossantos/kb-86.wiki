@@ -39,7 +39,7 @@ Thinking about several themes a few sprung to mind:
 ![image](images/covid.jpg)
 
 ### Planning
-Thinking out the next few weeks - planning
+Thinking out the next few weeks - planning. You can find this planning on the [home](https://github.com/mwdossantos/kb-86/wiki) page as well for the overall project.
 
 |When|What|Finalized|
 |:---|:---|:---:|
